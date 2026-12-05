@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — K. Ashok Kumar</title>
+<meta name="description" content="Research of K. Ashok Kumar: Faber–Krahn inequalities, polarization, torsional rigidity and shape variations, with publications and manuscripts.">
+<meta name="author" content="K. Ashok Kumar">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Research — K. Ashok Kumar">
+<meta property="og:description" content="Research of K. Ashok Kumar: Faber–Krahn inequalities, polarization, torsional rigidity and shape variations, with publications and manuscripts.">
+<meta property="og:url" content="https://ashokumark.github.io/research.html">
+<link rel="canonical" href="https://ashokumark.github.io/research.html">
+<meta name="theme-color" content="#0a6d34">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='14' fill='none' stroke='%231e4d8c' stroke-width='2.5'/%3E%3Ccircle cx='21.5' cy='16' r='5' fill='none' stroke='%23b23a30' stroke-width='2.5'/%3E%3C/svg%3E">
+<script>document.documentElement.className += " js";</script>
+
+<!-- Fonts: Inter for text, JetBrains Mono for the name, tabs and headings. KaTeX typesets the mathematics. -->
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/400-italic.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/inter@5.3.0/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.3.0/600.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/jetbrains-mono@5.3.0/700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css" integrity="sha384-WwGtaC6ywCHxA5cstpj/3+xIZvTez8dq2IcBQaXRkenHZ7FVVq1ZROtURwfbtTlG" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.js" integrity="sha384-a1WQdjRj162i159OYq041X6I4K8NenkrI09LlPmiHg0YOb7CR+wJOraXwK9abpnE" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/contrib/auto-render.min.js" integrity="sha384-bjyGPfbij8/NDKJhSGZNP/khQVgtHUE5exjm4Ydllo42FwIgYsdLO2lXGmRBf5Mz" crossorigin="anonymous"
+  onload="renderMathInElement(document.body, {delimiters: [{left: '$$', right: '$$', display: true}, {left: '$', right: '$', display: false}], throwOnError: false})"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="page-research">
+<a class="skip" href="#content">Skip to content</a>
+
+<nav class="topbar" aria-label="Main">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">K. Ashok Kumar</a>
+    <ul class="tabs">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="research.html" aria-current="page">Research</a></li>
+      <li><a href="talks.html">Talks</a></li>
+      <li><a href="teaching.html">Teaching</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="content">
+  <section class="card">
+    <h2>Research Overview</h2>
+    <p>I work on elliptic partial differential equations, the calculus of variations, shape optimization and isoperimetric inequalities, combining variational methods, geometric analysis and spectral techniques to prove sharp and strict inequalities on domains. Current work focuses on eigenvalue and torsional-rigidity problems, geometric properties of eigenfunctions, polarization methods and measures of asymmetry, mixed local–nonlocal and nonlocal elliptic operators, and cooperative elliptic systems.</p>
+    <p class="meta"><b>MSC 2020:</b> 35J92, 35P15, 35R11, 47J10, 49Q10.<br><b>Key words:</b> Faber–Krahn inequality, polarization, torsional rigidity, shape derivative, $p$-Laplacian, nonlocal operators.</p>
+  </section>
+
+  <section class="card">
+    <h2>Moving a hole</h2>
+    <p>Let $\Omega_t = B_R(0) \setminus \overline{B_r(te_1)}$ with $0 \le t &lt; R - r$: as $t$ grows, the hole moves towards the outer boundary. Impose the Dirichlet condition on the inner sphere and the Neumann condition on the outer sphere.</p>
+    <div class="thm" id="thm-a">
+      <p><b>Theorem A</b> (with T.&nbsp;V.&nbsp;Anoop and S.&nbsp;Kesavan, <a href="#AAK21">[AAK21]</a>). <i>The first eigenvalue of the Laplacian on $\Omega_t$ strictly decreases in $t$.</i></p>
+    </div>
+    <div class="thm" id="thm-b">
+      <p><b>Theorem B</b> (announced in <a href="#AAK21">[AAK21]</a>; proved in <a href="#A26a">[A26a]</a>). <i>Let $-\Delta v_t = 1$ in $\Omega_t$, with the same boundary conditions. The torsional rigidity $T(t) = \int_{\Omega_t} v_t \, dx$ strictly increases in $t$.</i></p>
+    </div>
+    <p>The proofs combine the geometry of level sets, reflection arguments and Hadamard’s formula for the shape derivative. For the fractional $p$-Laplacian <a href="#AB24">[AB24]</a> and the mixed local–nonlocal operator $-\Delta_p + (-\Delta_p)^s$ <a href="#AB25">[AB25]</a>, both with Dirichlet conditions, the first eigenvalue also strictly decreases as the hole moves outwards; there the key is the strict inequality below. The figure on the <a href="index.html">home page</a> solves the torsion problem in your browser: move the hole and watch $T(t)$ increase.</p>
+  </section>
+
+  <section class="card">
+    <h2>Strict Faber–Krahn inequalities under polarization</h2>
+    <p>Polarization with respect to a half-space $H$ is the simplest rearrangement: for each pair of mirror points $x$ and $\sigma_H(x)$, the larger value of a function is moved into $H$. It does not increase the energies that define the first eigenvalue, so $\lambda_1(P_H(\Omega)) \le \lambda_1(\Omega)$. Under mild assumptions, this inequality is strict unless $P_H(\Omega)$ is $\Omega$ itself or its mirror image $\sigma_H(\Omega)$. We prove this for the $p$-Laplacian with mixed boundary conditions when $p &gt; (2d+2)/(d+2)$ <a href="#AA23">[AA23]</a>, for the first $q$-eigenvalue of the fractional $p$-Laplacian <a href="#AB24">[AB24]</a>, and for the mixed local–nonlocal operator <a href="#AB25">[AB25]</a>. One consequence is strict monotonicity of the first eigenvalue under translations and rotations of an obstacle.</p>
+  </section>
+
+  <section class="card">
+    <h2>Reverse Faber–Krahn inequalities</h2>
+    <p>Payne and Weinberger proved in 1961 that among planar membranes of given area, fixed along an outer boundary of given length and free along the inner boundaries, the concentric annulus has the highest fundamental frequency. With T.&nbsp;V.&nbsp;Anoop I extended this to the first eigenvalue of the $p$-Laplacian on domains in any dimension whose outer boundary is a sphere <a href="#AA20">[AA20]</a>. As an application, the nodal set of a second eigenfunction of the $p$-Laplacian on a ball, with mixed boundary conditions, cannot be a concentric sphere.</p>
+  </section>
+
+  <section class="card" id="publications">
+    <h2>Publications</h2>
+    <h3>Published</h3>
+    <!-- Newest first. To add a paper, copy a whole <li> ... </li> block and change the key in both places. -->
+    <ol class="pubs">
+      <li id="AB25">
+        <span class="key">[AB25]</span>
+        <div>K. Ashok Kumar and <a href="https://nirjanbiswas.github.io/">Nirjan Biswas</a>, <cite>Strict Faber–Krahn-type inequality for the mixed local–nonlocal operator under polarization</cite>, Proceedings of the Edinburgh Mathematical Society <b>68</b> (2025), no.&nbsp;2, 506–525.
+          <span class="links"><a href="https://doi.org/10.1017/S001309152500001X">Journal</a><a href="https://arxiv.org/abs/2309.07520">arXiv</a></span></div>
+      </li>
+      <li id="AB24">
+        <span class="key">[AB24]</span>
+        <div>K. Ashok Kumar and <a href="https://nirjanbiswas.github.io/">Nirjan Biswas</a>, <cite>Strict monotonicity of the first $q$-eigenvalue of the fractional $p$-Laplace operator over annuli</cite>, Journal of Geometric Analysis <b>34</b> (2024), Paper No.&nbsp;96.
+          <span class="links"><a href="https://doi.org/10.1007/s12220-023-01539-9">Journal</a><a href="https://arxiv.org/abs/2305.16672">arXiv</a></span></div>
+      </li>
+      <li id="AA23">
+        <span class="key">[AA23]</span>
+        <div>T. V. Anoop and K. Ashok Kumar, <cite>Domain variations of the first eigenvalue via a strict Faber–Krahn type inequality</cite>, Advances in Differential Equations <b>28</b> (2023), no.&nbsp;7–8, 537–568.
+          <span class="links"><a href="https://doi.org/10.57262/ade028-0708-537">Journal</a><a href="https://arxiv.org/abs/2202.04033">arXiv</a></span></div>
+      </li>
+      <li id="AAK21">
+        <span class="key">[AAK21]</span>
+        <div>T. V. Anoop, K. Ashok Kumar and S. Kesavan, <cite>A shape variation result via the geometry of eigenfunctions</cite>, Journal of Differential Equations <b>298</b> (2021), 430–462.
+          <span class="links"><a href="https://doi.org/10.1016/j.jde.2021.07.001">Journal</a><a href="https://arxiv.org/abs/2009.13967">arXiv</a></span></div>
+      </li>
+      <li id="AA20">
+        <span class="key">[AA20]</span>
+        <div>T. V. Anoop and K. Ashok Kumar, <cite>On reverse Faber–Krahn inequalities</cite>, Journal of Mathematical Analysis and Applications <b>485</b> (2020), Paper No.&nbsp;123766.
+          <span class="links"><a href="https://doi.org/10.1016/j.jmaa.2019.123766">Journal</a><a href="https://arxiv.org/abs/1806.11491">arXiv</a></span></div>
+      </li>
+    </ol>
+
+    <h3>Completed manuscripts</h3>
+    <ol class="pubs">
+      <li id="A26a">
+        <span class="key">[A26a]</span>
+        <div>K. Ashok Kumar, <cite>Geometry of the torsion function and strict monotonicity of torsional rigidity for a Zaremba problem on eccentric annular domains</cite> (2026).</div>
+      </li>
+      <li id="A26b">
+        <span class="key">[A26b]</span>
+        <div>K. Ashok Kumar, <cite>Polarization asymmetry and the Fraenkel asymmetry: a sandwich inequality, and a complete rigidity proof for a mixed local–nonlocal Faber–Krahn inequality</cite> (2026).</div>
+      </li>
+      <li id="AB26">
+        <span class="key">[AB26]</span>
+        <div>K. Ashok Kumar and <a href="https://nirjanbiswas.github.io/">Nirjan Biswas</a>, <cite>Strict monotonicity of the first eigenvalue for integro-differential operators on annuli</cite> (2026).</div>
+      </li>
+    </ol>
+
+    <h3>In preparation</h3>
+    <ul>
+      <li>K. Ashok Kumar, <cite>Nonlinear and nonlocal torsion on eccentric annuli</cite>.</li>
+      <li>K. Ashok Kumar, <cite>Eigenfunction polarization asymmetry and quantitative Faber–Krahn inequalities for mixed local–nonlocal operators</cite>.</li>
+      <li>K. Ashok Kumar and Bhakti Bhusan Manna, <cite>Faber–Krahn inequalities for cooperative elliptic systems</cite>.</li>
+      <li>T. V. Anoop, K. Ashok Kumar and Abhishek Sarkar, <cite>Inequalities for mixed eigenvalues of the Laplacian over concentric annular domains</cite>.</li>
+    </ul>
+  </section>
+</main>
+
+<footer>© 2026 K. Ashok Kumar</footer>
+</body>
+</html>
